@@ -9,8 +9,8 @@
 <br/>
 <div align="center">
   <p> <strong>
-  I am passionate about DevOps and Go development, especially within the development of web applications and the integration of DevOps tools. I like to contribute to the Open Source and    engaging in the Cloud-native ecosystem. 
-  </strong>
+I'm a software engineer who likes building things and figuring out how they work.
+I write about things I learn and explore along the way.  </strong>
   </p>
     
 </div>
