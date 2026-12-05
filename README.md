@@ -1,5 +1,5 @@
 <div align="center">
-<h1> Hi there👋, I'm Aditya! </h1>
+<h1> Hi there👋, I'm Aaditya! </h1>
 </div>
 <br/>
 <div align="center">
